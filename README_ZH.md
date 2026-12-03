@@ -4,6 +4,8 @@
 
 使用 [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) 将录音分离为两条可播放的音轨。`voice` 输出包含估算出的前景人声，`background_noise` 输出包含其余声音，包括环境噪声、音乐以及模型未能分离的人声。两条音轨均保留原始采样率、声道数、批次大小和时长。
 
+<img width="1497" height="622" alt="Screenshot 2026-12-03 163346" src="https://github.com/user-attachments/assets/5544d584-8c7e-4c7a-ae01-192afdd0c784" />
+
 ## 使用方法
 
 打开[示例工作流](example_workflows/voice_isolator.json)，在 **Load Audio** 中选择一段录音。示例将 **Voice Isolator Model Loader** 和 **Load Audio** 连接到 **Voice Isolator Separate**，然后通过独立的音频播放器将两条音轨保存为 FLAC。文件位于 `output/audio/voice_isolator/`。如果只需播放音频，将任一输出连接到 **Preview Audio** 即可。
