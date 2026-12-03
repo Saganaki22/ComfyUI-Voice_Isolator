@@ -34,7 +34,7 @@ For manual installation, keep the checkpoint's original filename and put it in a
 
 ### ComfyUI Manager
 
-Once the package is published to the Comfy Registry, open **Manager** in ComfyUI and search for `comfyui-voice-isolator`. Select **Voice Isolator** by **saganaki22**, click **Install**, then restart ComfyUI and refresh the interface. For screenshots of the current and legacy Manager interfaces, see the [ComfyUI installation guide](https://docs.comfy.org/installation/install_custom_node).
+Open **Manager** in ComfyUI and search for `comfyui-voice-isolator`. Select **Voice Isolator** by **saganaki22**, click **Install**, then restart ComfyUI and refresh the interface. For screenshots of the current and legacy Manager interfaces, see the [ComfyUI installation guide](https://docs.comfy.org/installation/install_custom_node).
 
 ### Git clone
 

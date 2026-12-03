@@ -33,7 +33,7 @@
 
 ### ComfyUI Manager
 
-软件包发布到 Comfy Registry 后，打开 ComfyUI 中的 **Manager**，搜索 `comfyui-voice-isolator`。选择 **saganaki22** 开发的 **Voice Isolator**，点击 **Install**，然后重启 ComfyUI 并刷新界面。有关当前和旧版 Manager 界面的截图，请参阅 [ComfyUI 安装指南](https://docs.comfy.org/installation/install_custom_node)。
+打开 ComfyUI 中的 **Manager**，搜索 `comfyui-voice-isolator`。选择 **saganaki22** 开发的 **Voice Isolator**，点击 **Install**，然后重启 ComfyUI 并刷新界面。有关当前和旧版 Manager 界面的截图，请参阅 [ComfyUI 安装指南](https://docs.comfy.org/installation/install_custom_node)。
 
 ### Git 克隆
 
