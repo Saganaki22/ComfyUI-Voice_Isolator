@@ -37,7 +37,7 @@
 
 ### Git 克隆
 
-GitHub 仓库可用后，在包含 `main.py` 的 ComfyUI 文件夹中运行以下命令。
+在包含 `main.py` 的 ComfyUI 文件夹中运行以下命令。
 
 ```shell
 git clone https://github.com/saganaki22/ComfyUI-Voice_Isolator.git custom_nodes/ComfyUI-Voice_Isolator

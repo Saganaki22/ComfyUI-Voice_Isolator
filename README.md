@@ -38,7 +38,7 @@ Once the package is published to the Comfy Registry, open **Manager** in ComfyUI
 
 ### Git clone
 
-Once the GitHub repository is available, run this command from the ComfyUI folder that contains `main.py`.
+Run this command from the ComfyUI folder that contains `main.py`.
 
 ```shell
 git clone https://github.com/saganaki22/ComfyUI-Voice_Isolator.git custom_nodes/ComfyUI-Voice_Isolator
