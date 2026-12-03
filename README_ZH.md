@@ -33,7 +33,7 @@
 
 ### ComfyUI Manager
 
-打开 ComfyUI 中的 **Manager**，搜索 `comfyui-voice-isolator`。选择 **saganaki22** 开发的 **Voice Isolator**，点击 **Install**，然后重启 ComfyUI 并刷新界面。有关当前和旧版 Manager 界面的截图，请参阅 [ComfyUI 安装指南](https://docs.comfy.org/installation/install_custom_node)。
+打开 ComfyUI 中的 **Manager**，搜索 `comfyui-voice-isolator`。选择 **saganaki22** 开发的 **Voice Isolator**，点击 **Install**，然后重启 ComfyUI 并刷新界面。有关当前和旧版 Manager 界面的截图，请参阅 [ComfyUI 安装指南](https://docs.comfy.org/installation/install_custom_node)。Manager 可能会自动安装或更新依赖；如需保持现有依赖不变，请使用下方的 Git 克隆方式。
 
 ### Git 克隆
 
@@ -43,13 +43,15 @@
 git clone https://github.com/saganaki22/ComfyUI-Voice_Isolator.git custom_nodes/ComfyUI-Voice_Isolator
 ```
 
-在同一文件夹中，使用运行 ComfyUI 的 Python 解释器安装依赖。
+在同一文件夹中，使用运行 ComfyUI 的 Python 解释器安装指定版本的 Inworld 软件包。
 
 | ComfyUI 安装方式 | 命令 |
 | --- | --- |
-| 带有 `venv` 文件夹的 Windows 安装 | `.\venv\Scripts\python.exe -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
-| Windows 便携版 | `..\python_embeded\python.exe -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
-| 已激活的 ComfyUI 环境 | `python -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| 带有 `venv` 文件夹的 Windows 安装 | `.\venv\Scripts\python.exe -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| Windows 便携版 | `..\python_embeded\python.exe -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| 已激活的 ComfyUI 环境 | `python -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+
+`--no-deps` 参数可阻止 pip 安装、升级或降级任何依赖。如果 ComfyUI 环境缺少所需的库，请单独安装该库。
 
 重启 ComfyUI，刷新界面，然后搜索 **Voice Isolator Separate**，确认安装成功。
 

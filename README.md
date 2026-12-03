@@ -34,7 +34,7 @@ For manual installation, keep the checkpoint's original filename and put it in a
 
 ### ComfyUI Manager
 
-Open **Manager** in ComfyUI and search for `comfyui-voice-isolator`. Select **Voice Isolator** by **saganaki22**, click **Install**, then restart ComfyUI and refresh the interface. For screenshots of the current and legacy Manager interfaces, see the [ComfyUI installation guide](https://docs.comfy.org/installation/install_custom_node).
+Open **Manager** in ComfyUI and search for `comfyui-voice-isolator`. Select **Voice Isolator** by **saganaki22**, click **Install**, then restart ComfyUI and refresh the interface. For screenshots of the current and legacy Manager interfaces, see the [ComfyUI installation guide](https://docs.comfy.org/installation/install_custom_node). Manager may install or update dependencies automatically; use the Git clone method below to leave existing dependencies untouched.
 
 ### Git clone
 
@@ -44,13 +44,15 @@ Run this command from the ComfyUI folder that contains `main.py`.
 git clone https://github.com/saganaki22/ComfyUI-Voice_Isolator.git custom_nodes/ComfyUI-Voice_Isolator
 ```
 
-From that same folder, install the dependencies with the Python interpreter that runs ComfyUI.
+From that same folder, install the pinned Inworld package with the Python interpreter that runs ComfyUI.
 
 | ComfyUI installation | Command |
 | --- | --- |
-| Windows with a `venv` folder | `.\venv\Scripts\python.exe -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
-| Windows Portable | `..\python_embeded\python.exe -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
-| Already activated ComfyUI environment | `python -m pip install -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| Windows with a `venv` folder | `.\venv\Scripts\python.exe -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| Windows Portable | `..\python_embeded\python.exe -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+| Already activated ComfyUI environment | `python -m pip install --no-deps -r custom_nodes/ComfyUI-Voice_Isolator/requirements.txt` |
+
+The `--no-deps` flag prevents pip from installing, upgrading, or downgrading any dependency. If your ComfyUI environment lacks a required library, install that library separately.
 
 Restart ComfyUI, refresh the interface, and search for **Voice Isolator Separate** to confirm installation.
 
