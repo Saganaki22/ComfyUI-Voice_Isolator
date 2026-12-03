@@ -13,7 +13,7 @@ Listen to the same recording before and after separation.
 
 | Noisy input | Voice output | Background noise output |
 | --- | --- | --- |
-| <video controls width="320" src="https://github.com/user-attachments/assets/f974c451-f5b0-43b0-92f9-73a30eaa29f4"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/noisy_input.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/1bcf8a82-81eb-408b-a742-e2c2afe13454"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/voice.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/8295462c-dce7-42f7-8ab2-a639f56e1c98"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/background_noise.mp3) |
+| <video controls width="320" src="https://github.com/user-attachments/assets/09c7bc71-49ff-4480-af4f-2a13f30e4955"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/noisy_input.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/7285131d-2a96-4b84-8776-5742eecb7bf8"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/voice.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/514b3512-2a5b-460e-baaa-50169493ee42"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/background_noise.mp3) |
 
 ## Use
 
