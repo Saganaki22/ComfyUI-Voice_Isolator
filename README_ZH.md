@@ -6,6 +6,14 @@
 
 <img width="1497" height="622" alt="Screenshot 2026-12-03 163346" src="https://github.com/user-attachments/assets/5544d584-8c7e-4c7a-ae01-192afdd0c784" />
 
+## 音频示例
+
+试听同一段录音在分离前后的效果。
+
+| 噪声输入 | 人声输出 | 背景噪声输出 |
+| --- | --- | --- |
+| <video controls width="320" src="https://github.com/user-attachments/assets/f974c451-f5b0-43b0-92f9-73a30eaa29f4"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/noisy_input.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/1bcf8a82-81eb-408b-a742-e2c2afe13454"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/voice.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/8295462c-dce7-42f7-8ab2-a639f56e1c98"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/background_noise.mp3) |
+
 ## 使用方法
 
 打开[示例工作流](example_workflows/voice_isolator.json)，在 **Load Audio** 中选择一段录音。示例将 **Voice Isolator Model Loader** 和 **Load Audio** 连接到 **Voice Isolator Separate**，然后通过独立的音频播放器将两条音轨保存为 FLAC。文件位于 `output/audio/voice_isolator/`。如果只需播放音频，将任一输出连接到 **Preview Audio** 即可。

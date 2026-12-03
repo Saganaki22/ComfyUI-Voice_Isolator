@@ -7,6 +7,14 @@ Separate a recording into two playable audio tracks with [Inworld Voice Isolator
 <img width="1497" height="622" alt="Screenshot 2026-12-03 163346" src="https://github.com/user-attachments/assets/5544d584-8c7e-4c7a-ae01-192afdd0c784" />
 
 
+## Audio example
+
+Listen to the same recording before and after separation.
+
+| Noisy input | Voice output | Background noise output |
+| --- | --- | --- |
+| <video controls width="320" src="https://github.com/user-attachments/assets/f974c451-f5b0-43b0-92f9-73a30eaa29f4"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/noisy_input.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/1bcf8a82-81eb-408b-a742-e2c2afe13454"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/voice.mp3) | <video controls width="320" src="https://github.com/user-attachments/assets/8295462c-dce7-42f7-8ab2-a639f56e1c98"></video><br>[MP3](https://raw.githubusercontent.com/Saganaki22/ComfyUI-Voice_Isolator/main/samples/background_noise.mp3) |
+
 ## Use
 
 Open [the example workflow](example_workflows/voice_isolator.json) and choose a recording in **Load Audio**. The example connects **Voice Isolator Model Loader** and **Load Audio** to **Voice Isolator Separate**, then saves both tracks as FLAC with separate audio players. The files appear under `output/audio/voice_isolator/`. For playback alone, connect either output to **Preview Audio**.
