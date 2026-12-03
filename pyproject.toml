@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-voice-isolator"
+description = "Separate speech and background audio in ComfyUI with Inworld Voice Isolator."
+version = "1.0.0"
+authors = [{ name = "saganaki22" }]
+license = { file = "LICENSE" }
+dependencies = ["inworld-voice-isolation==1.0.0"]
+
+[project.urls]
+Repository = "https://github.com/saganaki22/ComfyUI-Voice_Isolator"
+
+[tool.comfy]
+PublisherId = "saganaki22"
+DisplayName = "Voice Isolator"
+Icon = "https://avatars.githubusercontent.com/u/84208527"
