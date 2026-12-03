@@ -4,6 +4,9 @@
 
 Separate a recording into two playable audio tracks with [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator). The `voice` output carries the estimated foreground speech. The `background_noise` output carries the remainder, including room noise, music, and any speech the model missed. Both retain the original sample rate, channel count, batch size, and duration.
 
+<img width="1497" height="622" alt="Screenshot 2026-12-03 163346" src="https://github.com/user-attachments/assets/5544d584-8c7e-4c7a-ae01-192afdd0c784" />
+
+
 ## Use
 
 Open [the example workflow](example_workflows/voice_isolator.json) and choose a recording in **Load Audio**. The example connects **Voice Isolator Model Loader** and **Load Audio** to **Voice Isolator Separate**, then saves both tracks as FLAC with separate audio players. The files appear under `output/audio/voice_isolator/`. For playback alone, connect either output to **Preview Audio**.
